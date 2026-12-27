@@ -2,6 +2,8 @@
 
 Archis is a automated Arch Linux maintenance CLI. Arch linux is an amazing OS, but it has a lot of maintenance. I personally forgot to run the update super often. This script runs all the required commands and checks your system of errors and log issues
 
+<img width="1872" height="1105" alt="image" src="https://github.com/user-attachments/assets/b618bd33-f5d5-47e9-8b96-8abd3e2882f4" />
+
 
 ## Features
 
