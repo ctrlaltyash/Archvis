@@ -2,12 +2,18 @@
 
 from rich.console import Console
 from rich.rule import Rule
-
 console = Console()
 
 
-def banner() -> None:
-    console.print(Rule(title="ArchVis", style="bold blue"))
+import subprocess
+
+def banner():
+    result = subprocess.run(
+        ["figlet", "-f", "slant", "ArchVis"],
+        capture_output=True,
+        text=True
+    )
+    print(result.stdout)
 
 def heading(text: str) -> None:
     console.print(f"\n[bold blue]{text}[/bold blue]")

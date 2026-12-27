@@ -6,18 +6,27 @@ from archvis.Checks.aur import aur_update
 from archvis.UI.output import heading, plain, error, success, banner, warning
 
 def main() -> int:
-    banner()
 
-    heading("Starting ArchVis...")
-    plain("ArchVis is a tool to help you maintain your Arch Linux system.")
+    banner()
+    print()
+    heading("Starting ArchVis, your Arch Linux maintenance tool...")
+    print()
+    print()
     plain("Updating your system...")
     pacman_ok = update_system()
+    print()
+    print()
 
     heading("Checking for AUR updates...")
     aur_ok, aur_available = aur_update()
+    print()
+    print()
+
 
     heading("Running health checks...")
     health_ok = run_health_checks()
+    print()
+    print()
 
     heading("Overall Summary:")
     if pacman_ok and aur_ok and health_ok:
