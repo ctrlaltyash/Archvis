@@ -1,17 +1,7 @@
-# Archvis - An automated arch maintainence script
+# Archvis - An automated arch maintenance script
 
-Archis is a automated arch-linux maintainence CLI. Arch linux is an amazing OS, but it has a lot of maintainence. I personally forgot to run the update super often. This script runs all the required commands and checks your system of errors and log issues
+Archis is a automated Arch Linux maintenance CLI. Arch linux is an amazing OS, but it has a lot of maintenance. I personally forgot to run the update super often. This script runs all the required commands and checks your system of errors and log issues
 
-After completing the one-time installation below, run ArchVis from any terminal
-with:
-
-```bash
-archvis
-```
-
-## Bugs
-
-1. I had the main file as SRC...  but idk it was js not working... i was advised to change it to the project name.. and it works now.., idk what happened?
 
 ## Features
 
@@ -64,6 +54,21 @@ archvis
    source ~/.bashrc
    ```
 
-Now `archvis` can be run from any terminal without activating the virtual
-environment. These setup steps are only needed once. ArchVis performs system
-maintenance when launched.
+
+## Security
+ArchVis running completely locally... No external entity will be able to view or access your sudo passwords. (Yes im not hacking you haha)
+
+Things to keep in mind:
+
+1. This doesn't magically fix any package breaks or mismatches. Always make sure you are sure of what your installing.
+2. The Yay repo is unoffically maintained. It may contain harmful files or viruses. Make sure you know which all packages you are updating.
+3. Kernal Panic and Log errors check uses journalCTL. There have been cases where errors are not logs by this tool.
+
+## Packages required
+1. Pacman
+2. Yay
+3. systemclt
+4. journalctl
+5. Figlet (For the ASCII art)
+
+
