@@ -1,0 +1,16 @@
+1 - Cd into ur project
+
+2 - make a virtual environment ---> python -m venv .venv
+
+3 - activate ----> source .venv/bin/activate.fish
+
+4 - pip install -e .
+
+5 - ArchVis
+
+
+
+
+Bugs
+
+1 - I had the main file as SRC...  but idk it was js not working... i was advised to change it to the project name.. and it works now.., idk what happened?
