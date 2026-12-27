@@ -1,4 +1,4 @@
-
+# Making sure that the systemctl command is available and checking for failed systemd units. Basically did you blow up ur system.
 
 from archvis.Core.runner import command_available, run_command
 from archvis.UI.output import error, success, warning, plain

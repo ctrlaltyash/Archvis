@@ -1,4 +1,4 @@
-""""Rice based termnial output for ArchVis"""
+# Rice based termnial output for ArchVis. Yay rice (yes im asian)
 
 from rich.console import Console
 from rich.rule import Rule
